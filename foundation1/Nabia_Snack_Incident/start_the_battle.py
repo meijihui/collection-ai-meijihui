@@ -6,7 +6,7 @@ if __name__ == "__main__":
     print("「嗯？有塞壬的气息……就在前方！」\n")
     try:
         # 传入暂停时间，让终端输出更像一场正在进行的战斗。
-        result = main_battle_loop(pause_seconds=0.2)
+        result = main_battle_loop()
         if result == "nagato":
             print("\n「哼，知道余的厉害就好！港区的和平，由余来守护！」")
         elif result == "nabiya":
