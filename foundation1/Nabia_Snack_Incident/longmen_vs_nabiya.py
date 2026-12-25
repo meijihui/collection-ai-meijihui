@@ -67,7 +67,7 @@ def calculate_final_damage(attack_value, defense_value):
 
 
 def apply_damage(current_HP, damage, defense=0):
-    final_damage = max(0, damage - defense)
+    final_damage = calculate_final_damage(damage, defense)
     return max(0, current_HP - final_damage)
 
 
@@ -148,7 +148,7 @@ def main_battle_loop(max_turns=100):
             return result
 
     print("==战斗结束：达到最大回合数==")
-    return "平局"
+    return "draw"
 
 
 if __name__ == "__main__":
